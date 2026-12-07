@@ -3,3 +3,4 @@ window.OMARCHY_THEMES = {"catppuccin":{"mode":"dark","bg":"#1e1e2e","fg":"#cdd6f
 // My own themes, so visitors can preview them on this page.
 window.OMARCHY_THEMES["australia"] = {mode:"dark",bg:"#121c2b",fg:"#e8d4b0",accent:"#e8b84a",red:"#c94b32",bg2:"#0e1622",bg3:"#0a1019",fg2:"#bfae8f"};
 window.OMARCHY_THEMES["liquid-glass"] = {mode:"dark",bg:"#1c1c1e",fg:"#f5f5f7",accent:"#0a84ff",red:"#ff453a",bg2:"#161618",bg3:"#101012",fg2:"#c7c7cc"};
+window.OMARCHY_THEMES["persia"] = {mode:"dark",bg:"#0f1526",fg:"#ece3d0",accent:"#38bfb8",red:"#e05a62",bg2:"#0a0f1c",bg3:"#060a13",fg2:"#b5b0a2"};
